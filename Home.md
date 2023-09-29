@@ -4,6 +4,8 @@ URLs and resources for varuous ActiveMQ subjects
 
 ## ActiveMQ
 https://blog.vologue.dev/kubernetes/2020/04/06/Active-MQ-in-Kubernetes.html
+https://github.com/jolokia/jolokia/blob/main/src/site/resources/templates/jolokia-access.xml
+
 
 ## Artemiscloud
 
